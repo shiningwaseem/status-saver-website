@@ -1,0 +1,17 @@
+{
+    "name": "Status Saver – Save & Share",
+    "short_name": "Status Saver",
+    "description": "Privacy-focused Android status saving, sharing and media management app by Muneeb Dev.",
+    "start_url": "../",
+    "display": "browser",
+    "background_color": "#081018",
+    "theme_color": "#35C759",
+    "icons": [
+        {
+            "src": "images/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
